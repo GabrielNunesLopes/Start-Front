@@ -16,6 +16,8 @@ RPG de ação estilo VRMMO no Roblox (Rojo + Luau). O vault Obsidian em `docs/RP
 - `wally install`: baixa ProfileStore para `Packages/` (rodar antes do `rojo serve`)
 - `selene src` · `stylua src`
 - Modelos: `blender --background --python tools/blender/build_models.py -- assets/models`
+- Cenário: `blender --background --python tools/blender/build_environment.py -- assets/environment`
+- Arte: siga `docs/RPG-Vault/06 Arte e Pipeline/` (estudos dos tutoriais)
 
 ## Testar no Studio
 Comandos de chat (DebugService): `/mob <Id> [n]`, `/boss <Id>`, `/killall`, `/daring <n>`, `/level <n>`, `/points <n>`, `/heal`, `/status <Id>`, `/companion`, `/hitbox`, `/time <h>`, `/weather <Nome>`.
