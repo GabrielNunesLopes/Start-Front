@@ -1,0 +1,1 @@
+-- UI (HUD de HP, Ímpeto em 4 cargas, barra de chefe, árvore) entra aqui; escute os Listeners dos controllers.

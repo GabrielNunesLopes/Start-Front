@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.luau text eol=lf
+*.md text eol=lf
+*.blend binary
+*.fbx binary
+*.obj binary
+*.png binary
+*.jpg binary
+*.rbxm binary
+*.rbxl binary

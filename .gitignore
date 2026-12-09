@@ -1,0 +1,32 @@
+# Dependências (wally install recria)
+Packages/
+ServerPackages/
+DevPackages/
+wally.lock
+
+# Rojo / Studio
+sourcemap.json
+*.rbxl.lock
+*.rbxlx.lock
+
+# Blender
+*.blend1
+*.blend2
+
+# Obsidian: estado de janela muda a cada abertura (causa conflito entre PCs)
+docs/RPG-Vault/.obsidian/workspace.json
+docs/RPG-Vault/.obsidian/workspace-mobile.json
+docs/RPG-Vault/.trash/
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+.venv/
+__pycache__/
+
+# Vídeos de referência: grandes demais e de terceiros (ficam só no seu PC)
+*.mp4
+*.mov
+*.mkv
